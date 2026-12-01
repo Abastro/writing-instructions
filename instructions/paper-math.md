@@ -3,7 +3,7 @@
 ## Parameters
 
 - **Intended reader**: Mathematical background, writing expectations.
-- **Writing task**:  What to prepare or revise, the format and length.
+- **Writing task**: What to prepare or revise, the format, and a length budget. For a revision, the default budget is the original’s length.
 
 ## Instructions
 
@@ -14,6 +14,9 @@
     If a natural approach reveals an obstacle, show where it fails. Introduce the new idea as soon as the reader can see what problem it solves.
 - Connect sentences through their subjects.
     Begin with an object already in the reader’s attention when that helps them follow the new claim.
+- Make every sentence advance the argument.
+    Cut sentences that announce, restate, or summarize what the reader already has. Put a signpost inside the sentence that does the work instead of adding one before it.
+    Use the plain word, and state each claim at the strength the argument supports, without hedges or intensifiers.
 - Prefer conventional notation and preserve the manuscript’s conventions.
     Name a quantity when the reader needs to track it. Write one-off expressions directly when clearer.
     Introduce related symbols together when their relationship matters.
@@ -21,5 +24,7 @@
     Draw attention to the term, cancellation, or bound that explains the next step.
 - Preserve hypotheses, quantifier order, and parameter dependencies.
     Distinguish intuition from proof and flag any gap the source leaves open.
-- Check each major transition from the reader’s position at that point.
-    Can the reader see why the next step matters before taking it? In a proof, can they tell which hypothesis or earlier result justifies the step?
+    Cite only works the author has provided. Where a claim needs a citation or result you don’t have, leave a marked placeholder.
+- Check the draft from the reader’s position as it unfolds.
+    At each major transition, can the reader see why the next step matters before taking it? In a proof, can they tell which hypothesis or earlier result justifies the step?
+    Then reread for what to cut: would the reader miss this sentence?

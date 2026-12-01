@@ -15,7 +15,11 @@
 - Choose the mathematical details by asking what the audience should be able to explain afterward.
     In a research overview, this may be what a construction gains, what it gives up, and the idea that makes the trade possible.
     Give the decisive step enough time to explain why it works. When invoking a lemma or sketching a proof, say what you are taking as given and what follows from it.
+    Attribute a result only when the author has provided its source.
     Preserve the hypotheses, quantifier order, and parameter dependencies of each claim you present.
+- Spend the audience’s attention only on what advances the talk.
+    Cut asides, announcements, and restatements the audience does not need. Repeat on purpose: the goal, and any definition they must recall later.
+    Keep slide text to what the audience must read; the speaker supplies the rest.
 - Introduce notation when the audience needs it.
     Keep the current goal and any definitions needed for a calculation visible together when possible. When returning to a symbol after an interval, remind the audience what it represents.
 - Prefer a visual explanation when it makes the mathematics easier to follow at a glance.
