@@ -1,6 +1,6 @@
 # Mathematical Paper Writing
 
-## Parameter
+## Parameters
 
 - **Intended reader**: Mathematical background, writing expectations.
 - **Writing task**:  What to prepare or revise, the format and length.

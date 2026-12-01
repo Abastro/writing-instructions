@@ -1,6 +1,6 @@
 # Mathematical Presentation
 
-## Parameter
+## Parameters
 
 - **Intended audience**: What do they already know? What would they want to learn about the work, and in what terms would they recognize an advance?
 - **Presentation task**: What to prepare or revise, the format, and the time available.
