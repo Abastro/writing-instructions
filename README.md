@@ -10,6 +10,8 @@ Each set of instructions is an [Agent Skill](https://agentskills.io/specificatio
 ├── README.md
 ├── Makefile                 # `make` zips each skill into dist/ for upload
 └── skills/
+    ├── agent-instructions/
+    │   └── SKILL.md         # Instructions for writing CLAUDE.md and AGENTS.md files
     ├── code/
     │   └── SKILL.md         # Instructions for writing source code
     ├── code-docs/
