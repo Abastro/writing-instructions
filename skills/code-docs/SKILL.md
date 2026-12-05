@@ -5,6 +5,8 @@ description: Use when writing or revising software documentation such as a READM
 
 # Software Documentation
 
+Documentation describes software as it is. For a design not yet built or a decision not yet made, use `design-doc`.
+
 ## Parameters
 
 Before writing, determine these parameters. Take them from the request, the project's instructions, or the existing documentation. If either is still unclear, ask before you start.
