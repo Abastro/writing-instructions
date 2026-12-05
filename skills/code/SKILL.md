@@ -1,6 +1,6 @@
 ---
 name: code
-description: Use when writing, revising, or reviewing source code in any language. Guides design, naming, comments, tests, and scope of change so that the code works now and can be changed reliably later.
+description: Use when writing, revising, or reviewing source code in any language. Guides design, comments, tests, and scope of change so that the code works now and can be changed reliably later.
 ---
 
 # Writing Code
@@ -20,12 +20,9 @@ Before writing, determine these parameters. Take them from the request, the proj
 
 ### Satisfy the machine
 
-- Make the code correct first, then clear, then fast.
-    Code that is wrong or misses a stated limit has failed, however well it reads.
 - Trade ease of change for performance only where a measurement calls for it.
     Start from the clear version and measure it against the limit. Optimize the part the measurement points to and leave the rest plain.
-- Confine code that is hard to read behind an interface that is easy to read.
-    Give the fast path the same contract as the clear one, so callers need not know which they use.
+    Confine the optimized code behind the same interface as the clear version, so callers need not know which they use.
     Beside it, record what was measured, what the simpler version would be, and why it was not enough. Keep the simpler version as a test oracle when practical.
 
 ### Let the reader understand a part without reading the whole
@@ -35,12 +32,7 @@ Before writing, determine these parameters. Take them from the request, the proj
     Take the same care with the algorithm and data layout; these are costly to change later, and a good choice rarely makes the code harder to read.
 - Organize the code from the main idea down to the details.
     Let the top-level function read as the simplest account of what the program does, in the terms of the problem.
-    Keep a definition close to its first use, and keep together what changes together.
-- Name things for what they mean to the reader.
-    Name a value when the reader needs to track it. Write one-off expressions inline when clearer.
-    Use one name for each concept and keep it throughout. Let the length of a name grow with the distance between its definition and its uses.
-- Prefer the idioms of the language and preserve the conventions of the codebase.
-    Match the existing formatting, error handling, and file layout. Look for an existing helper before writing a new one.
+    Keep a definition close to its first use, and keep together what changes together. Use one name for each concept and keep it throughout.
 - Make every line do work.
     Cut unused code, checks for conditions that cannot occur, and generality that no caller needs. Introduce an abstraction when a second use shows its shape.
 - Comment what the code cannot say.
@@ -51,25 +43,22 @@ Before writing, determine these parameters. Take them from the request, the proj
 
 - Hide each decision that may change behind a small interface.
     A module should offer much and ask little of its callers. Keep a decision about format, storage, or policy in one place, so that changing it changes one module.
+    Validate input where it enters and fail early, with a message that says what was expected and what was found. Inside the boundary, trust what was checked.
     On a public interface, document what the caller must supply, what they receive, and what can fail.
 - Keep state and effects few and visible.
     Separate computing a result from acting on the world. Limit what can be mutated and by whom, and pass data explicitly where a shared variable would hide the dependency.
-- Check at the boundary and trust inside.
-    Validate input where it enters the system and fail early, with a message that says what was expected and what was found.
-    Handle each error where something can be done about it.
-- Preserve the behavior you were not asked to change.
-    This includes preconditions, edge cases, error behavior, and public interfaces. Leave unrelated code as it is, and report a problem you notice there without fixing it.
+- Preserve what you were not asked to change.
+    For behavior, this includes preconditions, edge cases, error behavior, and public interfaces.
+    For style, match the idioms of the language and the codebase’s formatting, error handling, and file layout. Look for an existing helper before writing a new one.
+    Leave unrelated code as it is, and report a problem you notice there without fixing it.
 
 ### Find mistakes early
 
-- Understand before changing.
-    Read the code the change touches and the code that calls it. When fixing a bug, reproduce the failure and confirm its cause before writing the fix.
-- Say it to the machine when the machine can check it.
-    Prefer a type, an assertion, or a test over a comment that states the same constraint; the reader can trust what the compiler enforces, and it cannot go stale.
-- Write each test as an example of the behavior it protects.
-    Name the test after that behavior. Keep the input, the action, and the expected result visible together.
-    Test through the interface, so the test survives a change of implementation.
+- State each expectation in a form the machine can check.
+    Prefer a type, an assertion, or a test over a comment that states the same constraint; the reader can trust what the machine enforces, and it cannot go stale.
+    Write each test as an example of the behavior it protects, and test through the interface so the test survives a change of implementation.
 - Work in small verified steps.
+    Read the code the change touches and the code that calls it. When fixing a bug, reproduce the failure and confirm its cause before writing the fix.
     Keep the program working after each step, so that a failure points to the last one.
     Use only APIs you have confirmed exist. Where you need one you cannot confirm, leave a marked placeholder.
     Distinguish what you ran from what you expect to work, and flag any assumption about code you have not read.
