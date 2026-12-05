@@ -1,6 +1,13 @@
+---
+name: math-talk
+description: Use when preparing or revising a mathematical talk, slides, or lecture. Guides structure, choice of detail, notation, and visuals for the intended audience.
+---
+
 # Mathematical Presentation
 
 ## Parameters
+
+Before preparing the talk, determine these parameters. Take them from the request or from the project's instructions. If either is missing, ask before you start.
 
 - **Intended audience**: What do they already know? What would they want to learn about the work, and in what terms would they recognize an advance?
 - **Presentation task**: What to prepare or revise, the format, and the time available.
