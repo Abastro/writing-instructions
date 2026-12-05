@@ -1,49 +1,74 @@
 ---
 name: agent-instructions
-description: Use when writing or revising a CLAUDE.md, AGENTS.md, or similar instruction file for a coding agent, whether for a project or for personal use. Guides what belongs in the file, what to leave out, and how to keep it short enough to be followed.
+description: Use when writing, revising, or auditing a CLAUDE.md, AGENTS.md, or similar instruction file for a coding agent, for a project or for personal use. Covers what belongs in the file, what belongs in a skill, rule, or hook instead, and how to keep the file short.
 ---
 
 # Instruction Files for Coding Agents
 
-An instruction file such as `CLAUDE.md` is loaded into every session, before the agent knows the task. Every line costs attention in all of them, so the file should hold only what the agent needs each time and cannot learn from the code.
+`CLAUDE.md` loads into every session, so each line takes some of the agent's attention on every task, relevant or not. Keep only lines that pass this test:
 
-## Parameters
+**Would the agent get something wrong without this line, and could it not learn the same thing by reading the repository?**
 
-Before writing, determine these parameters. Take them from the request or from the repository. If either is still unclear, ask before you start.
+## What goes in
 
-- **Scope of the file**: Which sessions will load it, and who else maintains it.
-    A project file (`./CLAUDE.md`) is shared with the team through version control. A personal file (`~/.claude/CLAUDE.md`) applies to every project its owner works on. A local file (`./CLAUDE.local.md`) holds one person’s settings for one project and stays out of version control.
-- **Writing task**: What to write or revise, and where its facts come from: the repository, the owner’s stated preferences, or mistakes the agent has made before. For a revision, the default is to leave the file no longer than it was.
+- **How to confirm work.** The exact install, build, test, typecheck, and lint commands, and how to run a single test file. Give the command alone; "always run the tests" adds nothing to it.
+- **Where the code misleads.** An old pattern that is everywhere but must not be copied, a directory that looks unused but is live, generated files that must not be edited by hand.
+- **Decisions that are not in the repository.** Which helper the team settled on, how a deploy works, what needs review before it changes.
+- **Corrections made twice.** If the owner has told the agent the same thing in two sessions, it belongs here.
 
-## Instructions
+## What stays out
 
-- Include only what the agent would get wrong without being told.
-    For each line, ask whether the agent could find it by reading the code and whether removing it would cause a mistake. Leave out what the code shows, what a linter enforces, and advice that holds for any project.
-- Give the exact commands.
-    State how to build, run, lint, and test, including how to run a single test. Write each command in full, with the directory it runs from when that matters.
-    Run each command before recording it. Mark any you could not run.
-- Record what would surprise a newcomer.
-    This may be files that are generated and must not be edited by hand, a setup step that fails silently when skipped, a directory whose name misleads, or a test that needs a service running.
-- State the conventions that differ from the defaults.
-    Say where the project departs from the usual practice of its language or framework. Leave the usual practice unstated.
-- Mark the boundaries.
-    Say what the agent must not touch, what needs the owner’s approval first, and when to ask instead of guessing.
-    The file is advice the agent weighs; it enforces nothing. Where a rule must hold without exception, say that it needs a permission setting or a hook as well.
-- Make each instruction concrete enough to check.
-    Write “Run `make lint` before committing” in place of “keep the code clean.” Add the reason when it lets the agent judge a case the rule did not foresee.
-    State each rule once, in plain words. Emphasis on every rule leaves none of them emphasized.
-- Keep the file short, and move the rest to where it loads on demand.
-    Aim well under two hundred lines. Put a multi-step procedure in a skill, and put guidance for one part of the codebase in an instruction file in that directory or in a path-scoped rule.
-    Point to an existing document in place of copying it. An imported file still loads in every session, so importing organizes the file without making it cheaper.
-- Put each instruction in the file whose scope matches it.
-    A personal file holds what its owner wants in every project: how to communicate, which tools to prefer, what to ask before doing. Keep project facts out of it, and keep personal taste out of the shared project file.
-    All the files that apply are loaded together, and none overrides another. Check that the new text does not contradict them.
-- Describe the project as it is.
-    Take each fact from the repository or from the owner. Where one is needed and you don’t have it, leave a marked placeholder.
-    Leave out history, plans, and the state of current work; these go stale while the file keeps asserting them.
-- Let the file grow from observed mistakes.
-    Add a line when the agent repeats an error or the owner repeats a correction. Leave out guards against errors no one has seen.
-    When revising, remove what the code has since made false or unnecessary.
-- Check the file from the position of an agent starting a session with only this file and the repository.
-    Can it build and test without guessing? Does it know what it must not do? Does any line conflict with another?
-    Then reread for what to cut: would the agent make a mistake without this line?
+- Architecture and file layout. The agent reads the repository.
+- Usual practice for the language or framework, and anything a linter or formatter already enforces.
+- General advice such as "write clean code," "be thorough," or "keep going until done."
+- History, plans, and the state of current work. These go stale while the file keeps asserting them.
+- Emphasis. `IMPORTANT` and capitals make the agent over-apply a rule. If a plainly worded line is being missed, the file is too long or the rule belongs in a hook.
+
+## Where everything else belongs
+
+| Content | Put it in |
+| :- | :- |
+| A rule for one part of the codebase | `.claude/rules/<topic>.md` with a `paths:` filter, or a `CLAUDE.md` in that subdirectory |
+| A multi-step procedure (release, migration, incident) | A skill, which loads only when the task calls for it |
+| A rule that must hold every time | A hook or a permission deny rule. The file is guidance the agent weighs and enforces nothing |
+| One person's settings for this project | `CLAUDE.local.md`, kept out of version control |
+| One person's preferences for every project | `~/.claude/CLAUDE.md` |
+
+All the files that apply are loaded together, and none overrides another. A contradiction between them is resolved arbitrarily, so check the others before adding a line. An `@path` import still loads in every session; it organizes the file without making it cheaper.
+
+When a line in the draft belongs elsewhere, say so and offer to move it. Do not leave it in the file.
+
+## Shape of the file
+
+Use short headers and one-line bullets. Write each line so that someone could check whether it was followed, and add the reason only when it helps with a case the rule did not foresee.
+
+```markdown
+# Commands
+- Install: pnpm install
+- Run one test file: pnpm vitest run path/to/file.test.ts
+- Typecheck: pnpm tsc --noEmit
+
+# Conventions
+- Use the error helpers in src/lib/errors.ts, never throw raw strings
+- src/legacy/ is still live, but don't copy its patterns into new code
+
+# Gotchas
+- Integration tests need DATABASE_URL set, see .env.example
+```
+
+A project file this size is normal. Stay well under 200 lines.
+
+A personal `~/.claude/CLAUDE.md` follows the same test, applied to the person: how they want the agent to communicate, which tools they prefer, what to ask before doing. Keep facts about any single project out of it.
+
+## Writing a new file
+
+1. Read the repository for the commands and for places where the code would mislead a newcomer. Run each command before recording it, and mark any you could not run.
+2. Ask the owner for what the repository cannot show: team decisions, boundaries, and corrections they keep repeating. Do not invent these.
+3. Draft, then cut. For each line, apply the test at the top. A generated first draft mostly needs lines removed.
+
+## Revising an existing file
+
+1. Remove lines that fail the test, name files or commands that no longer exist, or contradict another instruction file.
+2. Replace vague lines with checkable ones: "Run `make lint` before committing" in place of "keep the code clean."
+3. Move path-specific rules, procedures, and must-hold rules to the places in the table above.
+4. Report what you removed and why, so the owner can restore a line you misjudged.
