@@ -1,6 +1,6 @@
 # Writing Instructions for LLMs
 
-This repository contains reusable instructions for drafting and revising technical prose with an LLM.
+This repository contains reusable instructions for drafting and revising technical prose and code with an LLM.
 Each set of instructions is an [Agent Skill](https://agentskills.io/specification): a folder with a `SKILL.md` whose description tells Claude when to load it.
 
 ## Structure
@@ -10,6 +10,10 @@ Each set of instructions is an [Agent Skill](https://agentskills.io/specificatio
 ├── README.md
 ├── Makefile                 # `make` zips each skill into dist/ for upload
 └── skills/
+    ├── code/
+    │   └── SKILL.md         # Instructions for writing source code
+    ├── commit-message/
+    │   └── SKILL.md         # Instructions for commit messages and PR descriptions
     ├── math-paper/
     │   └── SKILL.md         # Instructions for writing mathematical papers
     └── math-talk/
