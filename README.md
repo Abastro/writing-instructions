@@ -12,6 +12,8 @@ Each set of instructions is an [Agent Skill](https://agentskills.io/specificatio
 └── skills/
     ├── code/
     │   └── SKILL.md         # Instructions for writing source code
+    ├── code-docs/
+    │   └── SKILL.md         # Instructions for READMEs, API docs, and guides
     ├── commit-message/
     │   └── SKILL.md         # Instructions for commit messages and PR descriptions
     ├── math-paper/
