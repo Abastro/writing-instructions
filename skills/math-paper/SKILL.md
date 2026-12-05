@@ -1,6 +1,13 @@
+---
+name: math-paper
+description: Use when drafting or revising a mathematical paper, proof, or section of one. Guides structure, concision, notation, and rigor for the intended reader.
+---
+
 # Mathematical Paper Writing
 
 ## Parameters
+
+Before drafting, determine these parameters. Take them from the request or from the project's instructions. If either is missing, ask before you start.
 
 - **Intended reader**: Mathematical background, writing expectations.
 - **Writing task**: What to prepare or revise, the format, and a length budget. For a revision, the default budget is the original’s length.

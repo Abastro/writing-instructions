@@ -1,13 +1,28 @@
 # Writing Instructions for LLMs
 
 This repository contains reusable instructions for drafting and revising technical prose with an LLM.
+Each set of instructions is an [Agent Skill](https://agentskills.io/specification): a folder with a `SKILL.md` whose description tells Claude when to load it.
 
 ## Structure
 
 ```text
 .
 ├── README.md
-└── instructions/
-    ├── paper-math.md    # Instructions for writing mathematical papers
-    └── present-math.md  # Instructions for preparing mathematical talks
+├── scripts/
+│   └── package-skills.sh   # Zips each skill into dist/ for upload
+└── skills/
+    ├── math-paper/
+    │   └── SKILL.md         # Instructions for writing mathematical papers
+    └── math-talk/
+        └── SKILL.md         # Instructions for preparing mathematical talks
 ```
+
+## Install on claude.ai
+
+1. Run `scripts/package-skills.sh`. It writes one ZIP per skill to `dist/`.
+2. On claude.ai, go to **Customize > Skills**, click **+**, choose **Create skill**, then **Upload a skill**, and pick a ZIP.
+3. Turn the skill on. Skills enabled on your account also sync into Claude Code when you sign in with the same account.
+
+After you edit a skill, package it again and upload the new ZIP.
+
+The skill bodies are plain Markdown, so you can also paste them into other LLMs.
