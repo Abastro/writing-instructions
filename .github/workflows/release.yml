@@ -1,0 +1,37 @@
+# Build the skill ZIPs on every push to main and publish them on the
+# "latest" release, replacing the previous build.
+name: Release skills
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Build ZIPs
+        run: make
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Recreate the release so its tag points at this commit and
+          # ZIPs of removed skills do not linger.
+          gh release delete latest --cleanup-tag --yes || true
+          gh release create latest dist/*.zip \
+            --target "$GITHUB_SHA" \
+            --title "Latest skills" \
+            --notes "Skill ZIPs built from ${GITHUB_SHA::7}." \
+            --latest
