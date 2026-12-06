@@ -8,6 +8,8 @@ Each set of instructions is an [Agent Skill](https://agentskills.io/specificatio
 ```text
 .
 ├── README.md
+├── .github/workflows/
+│   └── release.yml          # Publishes the skill ZIPs on the latest release
 ├── Makefile                 # `make` zips each skill into dist/ for upload
 └── skills/
     ├── agent-instructions/
@@ -28,10 +30,12 @@ Each set of instructions is an [Agent Skill](https://agentskills.io/specificatio
 
 ## Install on claude.ai
 
-1. Run `make`. It writes one ZIP per skill to `dist/`, rebuilding only the skills that changed.
+1. Download a skill ZIP from the [latest release](https://github.com/Abastro/writing-instructions/releases/latest).
+   Every push to `main` rebuilds the release, so it always matches `main`.
+   To build locally instead, run `make`. It writes one ZIP per skill to `dist/`, rebuilding only the skills that changed.
 2. On claude.ai, go to **Customize > Skills**, click **+**, choose **Create skill**, then **Upload a skill**, and pick a ZIP.
 3. Turn the skill on. Skills enabled on your account also sync into Claude Code when you sign in with the same account.
 
-After you edit a skill, run `make` again and upload the new ZIP.
+After you edit a skill, merge the change to `main` (or run `make`) and upload the new ZIP.
 
 The skill bodies are plain Markdown, so you can also paste them into other LLMs.
