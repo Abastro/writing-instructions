@@ -7,7 +7,7 @@ description: Use when writing, revising, or auditing a CLAUDE.md, AGENTS.md, or 
 
 `CLAUDE.md` loads into every session, so each line takes some of the agent's attention on every task, relevant or not. Keep only lines that pass this test:
 
-**Would the agent get something wrong without this line, and could it not learn the same thing by reading the repository?**
+**Does this line change what the agent does, in a way it could not work out by reading the repository?**
 
 ## What goes in
 
@@ -42,6 +42,8 @@ When a line in the draft belongs elsewhere, say so and offer to move it. Do not 
 
 Use short headers and one-line bullets. Write each line so that someone could check whether it was followed, and add the reason only when it helps with a case the rule did not foresee.
 
+Say what to do. A line that only forbids names the unwanted behavior and leaves the agent to guess the wanted one, so pair every prohibition with the alternative: "Use the error helpers in `src/lib/errors.ts`" tells the agent more than "never throw raw strings."
+
 ```markdown
 # Commands
 - Install: pnpm install
@@ -49,8 +51,8 @@ Use short headers and one-line bullets. Write each line so that someone could ch
 - Typecheck: pnpm tsc --noEmit
 
 # Conventions
-- Use the error helpers in src/lib/errors.ts, never throw raw strings
-- src/legacy/ is still live, but don't copy its patterns into new code
+- Throw errors through the helpers in src/lib/errors.ts
+- src/legacy/ is still live; model new code on src/api/ instead of it
 
 # Gotchas
 - Integration tests need DATABASE_URL set, see .env.example
@@ -69,6 +71,6 @@ A personal `~/.claude/CLAUDE.md` follows the same test, applied to the person: h
 ## Revising an existing file
 
 1. Remove lines that fail the test, name files or commands that no longer exist, or contradict another instruction file.
-2. Replace vague lines with checkable ones: "Run `make lint` before committing" in place of "keep the code clean."
+2. Replace vague lines with checkable ones: "Run `make lint` before committing" in place of "keep the code clean." Give each bare prohibition its alternative.
 3. Move path-specific rules, procedures, and must-hold rules to the places in the table above.
 4. Report what you removed and why, so the owner can restore a line you misjudged.
