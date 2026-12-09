@@ -11,6 +11,8 @@ Each set of instructions is an [Agent Skill](https://agentskills.io/specificatio
 ├── .github/workflows/
 │   └── release.yml          # Publishes the skill ZIPs on the latest release
 ├── Makefile                 # `make` zips each skill into dist/ for upload
+├── guides/
+│   └── running-agents.md    # Guide for people who direct agents on a project
 └── skills/
     ├── agent-instructions/
     │   └── SKILL.md         # Instructions for writing CLAUDE.md and AGENTS.md files
@@ -27,6 +29,12 @@ Each set of instructions is an [Agent Skill](https://agentskills.io/specificatio
     └── math-talk/
         └── SKILL.md         # Instructions for preparing mathematical talks
 ```
+
+## Guides for people
+
+The skills are addressed to the LLM. The files in `guides/` are addressed to the person working with it.
+
+- [Running Work with Agents](guides/running-agents.md): pin down the goal and how it is verified, then let agents run wide.
 
 ## Install on claude.ai
 
