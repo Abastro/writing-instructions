@@ -34,7 +34,7 @@ Each set of instructions is an [Agent Skill](https://agentskills.io/specificatio
 
 The skills are addressed to the LLM. The files in `guides/` are addressed to the person working with it.
 
-- [Running Work with Agents](guides/running-agents.md): pin down the goal and how it is verified, then let agents run wide.
+- [Running Work with Agents](guides/running-agents.md): a goal, two principles, and their methods for directing agents and writing a brief.
 
 ## Install on claude.ai
 
