@@ -37,7 +37,7 @@ Before drafting, determine these parameters. Take them from the request or from 
     List the risks and open questions, and say what would settle each. Cite only sources and prior decisions the author has provided; where one is needed and you don’t have it, leave a marked placeholder.
 - Make every sentence advance the decision.
     Cut background the reader already has, sections kept only because a template lists them, and sentences that announce or restate.
-    Use the plain word, without praise for the design, hedges, or intensifiers. Use one term for each concept and keep it throughout.
+    Use one term for each concept and keep it throughout. Take the term from the codebase or the field, in its usual sense, and coin one only for a concept that has no name.
 - Check the draft from the reader’s position as it unfolds.
     After the opening, can they say what is proposed and why it matters? At each choice, can they see what else was considered and why it lost?
     Could someone who was not in the discussion build from this document, and could someone who disagrees find the claim to challenge?

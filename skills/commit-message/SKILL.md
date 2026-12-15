@@ -21,7 +21,7 @@ Before writing, determine these parameters. Take them from the request, the diff
     Why was the change needed? Why this approach over the obvious one? What behavior differs afterward?
     If a simpler approach fails, say where; it saves the next person from trying it.
 - Describe the change and leave out the work session.
-    Cut the order in which you tried things, and cut what the diff already shows. Use the plain word, without praise for the change or intensifiers.
+    Cut the order in which you tried things, and cut what the diff already shows. Call things by the names the code and the project use.
 - Give each commit one purpose.
     If the subject line needs “and”, consider splitting the commit. Keep reformatting and renaming apart from changes in behavior.
 - State each claim at the strength the evidence supports.
