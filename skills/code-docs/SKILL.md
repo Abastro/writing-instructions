@@ -32,9 +32,9 @@ Before writing, determine these parameters. Take them from the request, the proj
     For a function or type, state what the caller must supply, what they receive, what can fail, and any effect beyond the return value.
     Give units, ranges, defaults, and who owns a resource. Leave out what the names and types already say.
 - Use one term for each concept and keep it throughout.
-    Take the term from the code or the interface, so the reader can search for it. Define a term at its first use when the reader may not know it.
+    Take the term from the code or the interface, so the reader can search for it. Where the code has none, use the term the field uses, in its usual sense, instead of an everyday substitute or a coinage. Define a term at its first use when the reader may not know it.
 - Make every sentence serve the reader’s task.
-    Cut announcements, restatements, and praise for the software. Prefer the common word to a showier synonym (use, not utilize), and keep the technical terms the reader knows. State each claim at the strength the code supports.
+    Cut announcements, restatements, and praise for the software. State each claim at the strength the code supports.
     Address the reader directly and give instructions in the imperative.
 - Describe the software as it is.
     Take behavior from the code or from running it, and flag anything you inferred without checking. Where a fact is needed and you don’t have it, leave a marked placeholder.
