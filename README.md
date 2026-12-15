@@ -8,6 +8,7 @@ Each set of instructions is an [Agent Skill](https://agentskills.io/specificatio
 ```text
 .
 ├── README.md
+├── PRINCIPLES.md            # Goal and principles that the skills share
 ├── .github/workflows/
 │   └── release.yml          # Publishes the skill ZIPs on the latest release
 ├── Makefile                 # `make` zips each skill into dist/ for upload
@@ -29,6 +30,11 @@ Each set of instructions is an [Agent Skill](https://agentskills.io/specificatio
     └── math-talk/
         └── SKILL.md         # Instructions for preparing mathematical talks
 ```
+
+## Goal
+
+The skills aim at readable articles for the stated purpose and the intended audience.
+[PRINCIPLES.md](PRINCIPLES.md) states this goal and the principles the skills share. Read it before you add or change a skill.
 
 ## Guides for people
 
