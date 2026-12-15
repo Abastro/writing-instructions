@@ -34,7 +34,7 @@ Before writing, determine these parameters. Take them from the request, the proj
 - Use one term for each concept and keep it throughout.
     Take the term from the code or the interface, so the reader can search for it. Define a term at its first use when the reader may not know it.
 - Make every sentence serve the reader’s task.
-    Cut announcements, restatements, and praise for the software. Use the plain word, and state each claim at the strength the code supports.
+    Cut announcements, restatements, and praise for the software. Prefer the common word to a showier synonym (use, not utilize), and keep the technical terms the reader knows. State each claim at the strength the code supports.
     Address the reader directly and give instructions in the imperative.
 - Describe the software as it is.
     Take behavior from the code or from running it, and flag anything you inferred without checking. Where a fact is needed and you don’t have it, leave a marked placeholder.
