@@ -22,7 +22,6 @@ description: Use when writing, revising, or auditing a CLAUDE.md, AGENTS.md, or 
 - Usual practice for the language or framework, and anything a linter or formatter already enforces.
 - General advice such as "write clean code," "be thorough," or "keep going until done."
 - History, plans, and the state of current work. These go stale while the file keeps asserting them.
-- Emphasis. `IMPORTANT` and capitals make the agent over-apply a rule. If a plainly worded line is being missed, the file is too long or the rule belongs in a hook.
 
 ## Where everything else belongs
 
@@ -36,11 +35,13 @@ description: Use when writing, revising, or auditing a CLAUDE.md, AGENTS.md, or 
 
 All the files that apply are loaded together, and none overrides another. A contradiction between them is resolved arbitrarily, so check the others before adding a line. An `@path` import still loads in every session; it organizes the file without making it cheaper.
 
-When a line in the draft belongs elsewhere, say so and offer to move it. Do not leave it in the file.
+When a line in the draft belongs elsewhere, say so and offer to move it.
 
 ## Shape of the file
 
 Use short headers and one-line bullets. Write each line so that someone could check whether it was followed, and add the reason only when it helps with a case the rule did not foresee.
+
+Word each line plainly. `IMPORTANT` and capitals make the agent over-apply a rule, so when a plain line is being missed, shorten the file or move the rule to a hook.
 
 Say what to do. A line that only forbids names the unwanted behavior and leaves the agent to guess the wanted one, so pair every prohibition with the alternative: "Use the error helpers in `src/lib/errors.ts`" tells the agent more than "never throw raw strings."
 
@@ -60,12 +61,12 @@ Say what to do. A line that only forbids names the unwanted behavior and leaves 
 
 A project file this size is normal. Stay well under 200 lines.
 
-A personal `~/.claude/CLAUDE.md` follows the same test, applied to the person: how they want the agent to communicate, which tools they prefer, what to ask before doing. Keep facts about any single project out of it.
+A personal `~/.claude/CLAUDE.md` follows the same test, applied to the person: how they want the agent to communicate, which tools they prefer, what to ask before doing. Facts about a single project go in that project's file.
 
 ## Writing a new file
 
 1. Read the repository for the commands and for places where the code would mislead a newcomer. Run each command before recording it, and mark any you could not run.
-2. Ask the owner for what the repository cannot show: team decisions, boundaries, and corrections they keep repeating. Do not invent these.
+2. Ask the owner for what the repository cannot show: team decisions, boundaries, and corrections they keep repeating. Record only what they tell you.
 3. Draft, then cut. For each line, apply the test at the top. A generated first draft mostly needs lines removed.
 
 ## Revising an existing file

@@ -38,7 +38,7 @@ Before writing, determine these parameters. Take them from the request, the proj
     Address the reader directly and give instructions in the imperative.
 - Describe the software as it is.
     Take behavior from the code or from running it, and flag anything you inferred without checking. Where a fact is needed and you don’t have it, leave a marked placeholder.
-    Keep history and plans out of the description of current behavior. When the code changes, update the documentation in the same change.
+    Put history in a changelog and plans in a roadmap, apart from the description of current behavior. When the code changes, update the documentation in the same change.
 - Check the document from the reader’s position as it unfolds.
     Following only what is written, can a newcomer reach a working result? At each step, do they have what it requires?
     Can a returning reader find the detail they need from the headings alone?
