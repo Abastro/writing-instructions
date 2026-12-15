@@ -1,16 +1,12 @@
 # Goal and Principles of the Skills
 
-This file says what the skills in `skills/` are for and which judgments they share. Read it before you add a skill or change one.
-
-It uses the same layers as [Running Work with Agents](guides/running-agents.md). The goal stays fixed. A principle holds for every kind of writing the skills cover. The instructions inside each skill are the methods: they apply the principles to one kind of writing, and they are the part to replace when they fail.
+Read this before you add a skill or change one. The instructions inside each skill are methods that serve these principles, and they are the part to replace when they fail.
 
 ## Goal
 
 Readable articles for the stated purpose and the intended audience.
 
-An article here is whatever a skill produces: a paper, a talk, a design document, documentation, a commit message, or code.
-
-Readability belongs to a reader and a purpose, not to the text alone. A proof that a specialist reads easily loses a student, and a tutorial that serves a newcomer slows down someone looking up one detail. So an article is readable when its intended reader can do what they came to do with it, at the least cost in attention. Every principle below follows from that test.
+An article is readable when its intended reader can do what they came to do with it, at the least cost in attention.
 
 ## Principles for the article
 
