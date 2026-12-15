@@ -23,7 +23,7 @@ Before drafting, determine these parameters. Take them from the request or from 
     Begin with an object already in the reader’s attention when that helps them follow the new claim.
 - Make every sentence advance the argument.
     Cut sentences that announce, restate, or summarize what the reader already has. Put a signpost inside the sentence that does the work instead of adding one before it.
-    State each claim at the strength the argument supports, without hedges or intensifiers.
+    State each claim at the strength the argument supports.
 - Prefer conventional notation and terminology, and preserve the manuscript’s conventions.
     Use each term in the sense the field gives it, instead of an everyday substitute or a coinage.
     Name a quantity when the reader needs to track it. Write one-off expressions directly when clearer.
