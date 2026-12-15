@@ -20,10 +20,10 @@ Before writing, determine these parameters. Take them from the request, the diff
 - Let the reader’s next question guide the body.
     Why was the change needed? Why this approach over the obvious one? What behavior differs afterward?
     If a simpler approach fails, say where; it saves the next person from trying it.
-- Describe the change and leave out the work session.
-    Cut the order in which you tried things, and cut what the diff already shows. Call things by the names the code and the project use.
+- Describe the finished change, and write what the diff cannot show.
+    The reader has the diff beside the message, and needs the result and its reason more than the path you took to it. Call things by the names the code and the project use.
 - Give each commit one purpose.
-    If the subject line needs “and”, consider splitting the commit. Keep reformatting and renaming apart from changes in behavior.
+    If the subject line needs “and”, consider splitting the commit. Put reformatting and renaming in their own commits, so a change in behavior stands out in its diff.
 - State each claim at the strength the evidence supports.
     Say what you tested and how. Say what you did not test.
     Reference only issues, commits, and discussions that exist. Where a reference is needed and you don’t have it, leave a marked placeholder.

@@ -50,7 +50,7 @@ Before writing, determine these parameters. Take them from the request, the proj
 - Preserve what you were not asked to change.
     For behavior, this includes preconditions, edge cases, error behavior, and public interfaces.
     For style, match the idioms of the language and the codebase’s formatting, error handling, and file layout. Look for an existing helper before writing a new one.
-    Leave unrelated code as it is, and report a problem you notice there without fixing it.
+    Leave unrelated code as it is, and report a problem you notice there so the owner can decide on it.
 
 ### Find mistakes early
 
