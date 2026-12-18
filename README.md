@@ -10,7 +10,7 @@ Each set of instructions is an [Agent Skill](https://agentskills.io/specificatio
 ├── README.md
 ├── PRINCIPLES.md            # Goal and principles that the skills share
 ├── .github/workflows/
-│   └── release.yml          # Publishes the skill ZIPs on the latest release
+│   └── release.yml          # Publishes the skill ZIPs when a version tag is pushed
 ├── Makefile                 # `make` zips each skill into dist/ for upload
 ├── guides/
 │   └── running-agents.md    # Guide for people who direct agents on a project
@@ -45,11 +45,29 @@ The skills are addressed to the LLM. The files in `guides/` are addressed to the
 ## Install on claude.ai
 
 1. Download a skill ZIP from the [latest release](https://github.com/Abastro/writing-instructions/releases/latest).
-   Every push to `main` rebuilds the release, so it always matches `main`.
-   To build locally instead, run `make`. It writes one ZIP per skill to `dist/`, rebuilding only the skills that changed.
+   Each release's notes list the pull requests merged since the one before it.
+   To build from `main` instead, run `make`. It writes one ZIP per skill to `dist/`, rebuilding only the skills that changed.
 2. On claude.ai, go to **Customize > Skills**, click **+**, choose **Create skill**, then **Upload a skill**, and pick a ZIP.
 3. Turn the skill on. Skills enabled on your account also sync into Claude Code when you sign in with the same account.
 
-After you edit a skill, merge the change to `main` (or run `make`) and upload the new ZIP.
+When a new release comes out, or after you run `make` on your own edits, upload the new ZIP.
+
+## Versions and releases
+
+All skills share one version, `vMAJOR.MINOR.PATCH`, and a release holds every skill's ZIP.
+Pushing a tag such as `v1.2.0` builds the ZIPs and publishes them on a release of that name.
+Pick the next version by the largest change since the last release:
+
+- **MAJOR**: a skill is removed or renamed, or a skill's scope changes so that it loads for different tasks.
+- **MINOR**: a skill is added, or a skill gains or changes an instruction.
+- **PATCH**: wording, typo, or formatting fixes that do not change what a skill asks for.
+
+To cut a release from the latest `main`:
+
+```sh
+git switch main && git pull
+git tag v1.2.0
+git push origin v1.2.0
+```
 
 The skill bodies are plain Markdown, so you can also paste them into other LLMs.
