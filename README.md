@@ -10,7 +10,7 @@ Each set of instructions is an [Agent Skill](https://agentskills.io/specificatio
 ├── README.md
 ├── PRINCIPLES.md            # Goal and principles that the skills share
 ├── .github/workflows/
-│   └── release.yml          # Publishes the skill ZIPs when a version tag is pushed
+│   └── release.yml          # Publishes the skill ZIPs for a version tag
 ├── Makefile                 # `make` zips each skill into dist/ for upload
 ├── guides/
 │   └── running-agents.md    # Guide for people who direct agents on a project
@@ -55,19 +55,22 @@ When a new release comes out, or after you run `make` on your own edits, upload 
 ## Versions and releases
 
 All skills share one version, `vMAJOR.MINOR.PATCH`, and a release holds every skill's ZIP.
-Pushing a tag such as `v1.2.0` builds the ZIPs and publishes them on a release of that name.
+Publishing a version such as `v1.2.0` builds the ZIPs and publishes them on a release of that name.
 Pick the next version by the largest change since the last release:
 
 - **MAJOR**: a skill is removed or renamed, or a skill's scope changes so that it loads for different tasks.
 - **MINOR**: a skill is added, or a skill gains or changes an instruction.
 - **PATCH**: wording, typo, or formatting fixes that do not change what a skill asks for.
 
-To publish a release of the latest `main`, tag it and push the tag:
+To publish a release of the latest `main`, either:
 
-```sh
-git switch main && git pull
-git tag v1.2.0
-git push origin v1.2.0
-```
+- On GitHub, open **Actions**, choose **Release skills**, click **Run workflow**, enter the version (such as `v1.2.0`), and run it on `main`. This works in a phone's browser too.
+- Or tag `main` and push the tag:
+
+  ```sh
+  git switch main && git pull
+  git tag v1.2.0
+  git push origin v1.2.0
+  ```
 
 The skill bodies are plain Markdown, so you can also paste them into other LLMs.
