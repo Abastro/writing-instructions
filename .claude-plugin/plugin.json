@@ -1,4 +1,10 @@
 {
   "name": "writing-instructions",
-  "version": "1.0.0"
+  "version": "1.1.0",
+  "description": "Skills for drafting and revising technical prose and code: source code, commit messages, docs, design docs, agent instructions, and mathematical papers and talks.",
+  "author": {
+    "name": "Abastro",
+    "url": "https://github.com/Abastro"
+  },
+  "homepage": "https://github.com/Abastro/writing-instructions"
 }
