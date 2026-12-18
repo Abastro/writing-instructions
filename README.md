@@ -62,7 +62,7 @@ Pick the next version by the largest change since the last release:
 - **MINOR**: a skill is added, or a skill gains or changes an instruction.
 - **PATCH**: wording, typo, or formatting fixes that do not change what a skill asks for.
 
-To cut a release from the latest `main`:
+To publish a release of the latest `main`, tag it and push the tag:
 
 ```sh
 git switch main && git pull

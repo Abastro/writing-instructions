@@ -1,5 +1,5 @@
 # Publish a release with the skill ZIPs when a version tag is pushed.
-# Cut a release with:
+# Publish a release with:
 #   git tag v1.2.0 && git push origin v1.2.0
 name: Release skills
 
