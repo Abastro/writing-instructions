@@ -1,0 +1,20 @@
+{
+  "name": "writing-instructions",
+  "owner": {
+    "name": "Abastro",
+    "url": "https://github.com/Abastro"
+  },
+  "description": "Skills for drafting and revising technical prose and code.",
+  "plugins": [
+    {
+      "name": "writing-instructions",
+      "description": "Skills for drafting and revising technical prose and code: source code, commit messages, docs, design docs, agent instructions, and mathematical papers and talks.",
+      "source": {
+        "source": "github",
+        "repo": "Abastro/writing-instructions",
+        "ref": "stable"
+      },
+      "homepage": "https://github.com/Abastro/writing-instructions"
+    }
+  ]
+}
