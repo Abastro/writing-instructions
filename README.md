@@ -9,8 +9,10 @@ Each set of instructions is an [Agent Skill](https://agentskills.io/specificatio
 .
 ├── README.md
 ├── PRINCIPLES.md            # Goal and principles that the skills share
+├── .claude-plugin/
+│   └── marketplace.json     # Lists the skills as one plugin, fetched from the stable branch
 ├── .github/workflows/
-│   └── release.yml          # Publishes the skill ZIPs for a version tag
+│   └── release.yml          # Publishes a version: skill ZIPs and the stable branch
 ├── Makefile                 # `make` zips each skill into dist/ for upload
 ├── guides/
 │   └── running-agents.md    # Guide for people who direct agents on a project
@@ -44,18 +46,33 @@ The skills are addressed to the LLM. The files in `guides/` are addressed to the
 
 ## Install on claude.ai
 
+### As a plugin, which updates itself
+
+This repository is a plugin marketplace with one plugin, `writing-instructions`, that holds all the skills.
+The plugin follows the `stable` branch, which moves only when a new version is released.
+
+1. On claude.ai, go to **Customize > Plugins**, choose **Add**, then **Add marketplace**, and enter `Abastro/writing-instructions`.
+2. Add the `writing-instructions` plugin. Its skills appear under **Customize > Skills** as `writing-instructions:code` and so on.
+3. On the marketplace, turn on **Sync automatically**, or choose **Check for updates** after a release.
+
+Plugins on your account also sync into Claude Code when you sign in with the same account.
+If you uploaded the skills as ZIPs before, remove those copies so that each skill is loaded once.
+
+### As separate skill ZIPs
+
 1. Download a skill ZIP from the [latest release](https://github.com/Abastro/writing-instructions/releases/latest).
    Each release's notes list the pull requests merged since the one before it.
    To build from `main` instead, run `make`. It writes one ZIP per skill to `dist/`, rebuilding only the skills that changed.
 2. On claude.ai, go to **Customize > Skills**, click **+**, choose **Create skill**, then **Upload a skill**, and pick a ZIP.
-3. Turn the skill on. Skills enabled on your account also sync into Claude Code when you sign in with the same account.
+3. Turn the skill on.
 
-When a new release comes out, or after you run `make` on your own edits, upload the new ZIP.
+An uploaded skill does not update. When a new release comes out, remove the old skill and upload the new ZIP.
 
 ## Versions and releases
 
 All skills share one version, `vMAJOR.MINOR.PATCH`, and a release holds every skill's ZIP.
 Publishing a version such as `v1.2.0` builds the ZIPs and publishes them on a release of that name.
+If it is the newest version, the `stable` branch moves to it, with a `.claude-plugin/plugin.json` that carries the version, and plugin installs pick it up.
 Pick the next version by the largest change since the last release:
 
 - **MAJOR**: a skill is removed or renamed, or a skill's scope changes so that it loads for different tasks.

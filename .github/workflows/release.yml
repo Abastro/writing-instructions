@@ -51,3 +51,49 @@ jobs:
             --title "$TAG" \
             --generate-notes \
             --latest
+
+  # Move the stable branch to the new release, with a plugin manifest that
+  # carries its version. The plugin in .claude-plugin/marketplace.json is
+  # fetched from that branch, so people who added this repository as a
+  # marketplace get each release, and nothing in between.
+  stable:
+    needs: release
+    runs-on: ubuntu-latest
+    env:
+      TAG: ${{ github.event_name == 'workflow_dispatch' && inputs.version || github.ref_name }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ env.TAG }}
+
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          path: main
+
+      - name: Check that this is the newest release
+        id: newest
+        run: |
+          # Releasing a fix to an older version leaves the branch alone.
+          newest=$(git ls-remote --tags --refs origin 'v*' \
+            | sed 's|.*refs/tags/||' \
+            | grep -E '^v[0-9]+\.[0-9]+\.[0-9]+$' | sort -V | tail -n1)
+          echo "Newest version: $newest"
+          echo "update=$([ "$newest" = "$TAG" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+
+      - name: Update the stable branch
+        if: steps.newest.outputs.update == 'true'
+        run: |
+          mkdir -p .claude-plugin
+          # Take the description and author from the marketplace entry.
+          jq --arg version "${TAG#v}" \
+            '{name: "writing-instructions", version: $version,
+              description: .plugins[0].description,
+              author: .owner, homepage: .plugins[0].homepage}' \
+            "$GITHUB_WORKSPACE/main/.claude-plugin/marketplace.json" \
+            > .claude-plugin/plugin.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add .claude-plugin/plugin.json
+          git commit -m "Release $TAG as the writing-instructions plugin"
+          git push --force origin HEAD:refs/heads/stable
