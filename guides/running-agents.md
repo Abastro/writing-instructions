@@ -21,6 +21,7 @@ Success means what you want together with how it is verified. The check stands i
 Methods:
 
 - **Write down three things before the work starts**, and keep them fixed: the outcome you want, the environment and constraints it has to hold in, and a check that an agent can run without you.
+- **Have an agent interview you when you cannot yet write them.** Its questions bring out what you know and make you decide what you have not. See [When an Agent Should Ask You Questions](asking-questions.md).
 - **Settle a criterion on a small piece of work** if you expect it to change. Each change makes the results produced under the old version stop counting.
 - **Put the check as close to the real goal as you can afford.** A cheap check on each part can pass while the whole misses. Measuring parts separately and combining the numbers is not the same as measuring the result.
 - **Keep looking at the real result yourself.** If agents report passed checks for days and the number you care about has not moved, the check has drifted from the goal. Step back and find where the time or cost actually goes.

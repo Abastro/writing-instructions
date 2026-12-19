@@ -1,12 +1,28 @@
 # When an Agent Should Ask You Questions
 
-This guide is for the person who gives work to an AI agent. It tells you when to have the agent interview you, and gives the instruction to paste.
+This guide is for the person who gives work to an AI agent. It extends Principle 1 of [Running Work with Agents](running-agents.md), and it uses the same three layers: a goal, a principle, and methods that can be replaced.
 
-Have the agent ask before the work starts, only about what you alone know, and only when a wrong guess is costly to find. Otherwise have it decide and list its assumptions.
+The evidence behind the methods is in the [survey](../research/asking-questions.md).
 
-The evidence behind each rule is in the [survey](../research/asking-questions.md).
+## Goal
 
-## Pick a mode
+Get the results you want at the speed agents make possible.
+
+An interview serves this goal by pinning down success before the work starts. You often cannot state the goal in full beforehand. Part of it you know and have not said, and part of it you have not decided. The agent's questions bring out the first part and make you decide the second.
+
+## Principle: Have the agent ask for what only you can supply, before the work, in proportion to what a wrong guess costs
+
+The principle holds three judgments.
+
+- **Only you.** Your attention is the scarce resource. What the files or the web can answer, the agent finds for itself.
+- **Before the work.** The goal shapes everything built on it, so a question about the goal is worth the most at the start.
+- **In proportion.** A wrong guess in a short result costs one retry. A wrong guess in a paper costs a full reading to find. Where you would refine the result anyway, questions add little.
+
+## Methods
+
+Each method has a source in the survey. Replace one when it fails, and leave the principle alone.
+
+### Choose how much to ask
 
 | | Quick job | Work that must fit you |
 | --- | --- | --- |
@@ -14,29 +30,46 @@ The evidence behind each rule is in the [survey](../research/asking-questions.md
 | Questions | None. | An interview before any work. |
 | The agent | Decides everything and ends with its assumptions. | Follows the steps below. |
 
-## Steps for work that must fit you
+### Run the interview
 
-1. **Read first.** The agent reads the material and never asks what it can find there.
-2. **Ask before starting.** It asks 2 to 4 open questions per round about the goal, the reader, the claims and the constraints. Each question carries its recommended answer.
-3. **Stop when the questions turn trivial.** Each round builds on your answers. End the rounds when you would answer mostly "you decide".
-4. **List the assumptions.** The agent states what it will assume for everything it did not ask, and you correct the wrong ones.
-5. **Confirm an outline.** It writes a short outline, and you approve it.
-6. **Draft without interruptions.** It notes new assumptions and lists them at the end. It stops only for a missing input.
+1. **Read first.** The agent reads the material and asks only what it cannot find there.
+2. **Ask before starting.** It asks 2 to 4 open questions per round about the goal, the reader, the claims, the constraints, and the check that will show the result is right. Each question carries its recommended answer.
+3. **Answer, or hand the choice back.** Where you have no preference, say "you decide". Each round builds on your answers.
+4. **Stop at diminishing returns.** The interview ends when further questions would not change the work, or when you answer mostly "you decide".
+5. **List the assumptions.** The agent states what it will assume for everything it did not ask, and you correct the wrong ones.
+6. **Confirm the brief.** It writes the outcome, the constraints, and the check as a short outline, and you approve it. These are the three things the agents guide asks you to write down.
+7. **Work without interruptions.** The agent notes new assumptions and lists them with the result. It stops only for a missing input.
 
-## What makes a question worth asking
+### Know your part
 
-- Only you can answer it. The files and the web cannot.
+| You | The agent |
+| --- | --- |
+| Choose how much to ask. | Reads the material first. |
+| Answer the questions. | Chooses the questions that would change the work. |
+| Correct the assumptions. | Recommends an answer to each question. |
+| Approve the brief. | Follows up on vague or conflicting answers. |
+| | Lists its assumptions and writes the brief. |
+
+### Judge a question
+
+A question is worth your attention when it passes these tests. Tell the agent when its questions fail them.
+
+- Only you can answer it.
 - Your answer would change the structure or the claims.
-- You can answer it from what you know now. For style, ask to see two samples and react to them.
+- You can answer it from what you know now.
 - It has no obvious answer. "Is security important?" fails this test.
 - It makes you think. Open questions beat fill-in-the-blank ones.
 
-## Instructions to paste
+### Keep an answer you give twice
+
+When you give the same answer in two interviews, write it into the project's instructions. The agents guide says to replace a correction you have given twice with a mechanism, and a repeated answer is the same case.
+
+### Instructions to paste
 
 For a quick job:
 
 ```text
-Do not ask me questions. Decide anything unclear yourself, and end with a short list of the assumptions you made.
+Decide anything unclear yourself, and end with a short list of the assumptions you made.
 ```
 
 For work that must fit you:
@@ -44,18 +77,18 @@ For work that must fit you:
 ```text
 Before you start, interview me.
 
-1. Read the material I gave you first. Do not ask what you can find there.
-2. Ask 2 to 4 open questions per round about the goal, the reader, the main claims and the constraints. Give your recommended answer with each question.
+1. Read the material I gave you first, and ask only what you cannot find there.
+2. Ask 2 to 4 open questions per round about the goal, the reader, the main claims, the constraints, and how I will check the result. Give your recommended answer with each question.
 3. Ask only what would change the structure or the claims. Decide the rest yourself.
-4. Build each round on my answers. Continue until I say the questions have turned trivial.
+4. Build each round on my answers. Continue until further questions would not change the work, or until I answer mostly "you decide".
 5. Then list the assumptions you will make for everything you did not ask, and wait for my corrections.
-6. Then write a short outline and wait for my approval.
-7. While drafting, do not stop to ask unless an input is missing. Note each new assumption and list them all at the end.
+6. Then write the outcome, the constraints, and the check as a short outline, and wait for my approval.
+7. While working, proceed on a stated assumption unless an input is missing. List every new assumption with the result.
 ```
 
-## Why these rules
+## Evidence for the methods
 
-| Rule | Evidence |
+| Method | Evidence |
 | --- | --- |
 | Tell the agent to ask | Models do not ask unless prompted, and asking improved results on underspecified coding tasks by up to 74% ([Ambig-SWE](https://arxiv.org/abs/2502.13069)). |
 | Ask before starting | Clarifying the goal loses nearly all value after 10% of the work. Clarifying past the midpoint is worse than never asking ([timing study](https://arxiv.org/abs/2605.07937)). |
@@ -66,8 +99,4 @@ Before you start, interview me.
 | Stop at diminishing returns | Shared skills stop there, or when the person mostly answers "up to you" ([interview protocol](https://cdn.jsdelivr.net/npm/claude-code-skills@0.5.0/data/skills/gepetto/references/interview-protocol.md)). |
 | List the assumptions | Guides advise correcting assumptions before the agent starts ([Software Mansion](https://agentic-engineering.swmansion.com/becoming-productive/what-not-to-do/)). |
 
-## Limits
-
-- The coding studies use simulated users. The studies with real people cover one-page documents, not papers.
-- Two rules are untested: letting you judge when to stop, and reacting to style samples.
-- The sources were read on 19 December 2026.
+The coding studies use simulated users. The studies with real people cover one-page documents, not papers. The sources were read on 19 December 2026.
