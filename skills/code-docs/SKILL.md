@@ -9,7 +9,7 @@ Documentation describes software as it is. For a design not yet built or a decis
 
 ## Parameters
 
-Before writing, determine these parameters. Take them from the request, the project's instructions, or the existing documentation. If either is still unclear, ask before you start.
+Before writing, determine these parameters. Take them from the request, the project's instructions, or the existing documentation. If either is still unclear, ask before you start. When the request is brief and the document must fit the author's preferences, use the `interview` skill to ask.
 
 - **Intended reader**: Who will read the document and what they came to do. Are they deciding whether to use the software, using it for the first time, looking up a detail, or changing the code? What do they already know?
 - **Documentation task**: What to write or revise, where it will live, and its format. For a revision, the default is to keep the original’s structure and length.

@@ -15,7 +15,10 @@ Each set of instructions is an [Agent Skill](https://agentskills.io/specificatio
 │   └── release.yml          # Publishes a version: skill ZIPs and the stable branch
 ├── Makefile                 # `make` zips each skill into dist/ for upload
 ├── guides/
-│   └── running-agents.md    # Guide for people who direct agents on a project
+│   ├── running-agents.md    # Guide for people who direct agents on a project
+│   └── asking-questions.md  # Guide on when to have an agent interview you
+├── research/
+│   └── asking-questions.md  # Survey of sources behind that guide
 └── skills/
     ├── agent-instructions/
     │   └── SKILL.md         # Instructions for writing CLAUDE.md and AGENTS.md files
@@ -27,6 +30,8 @@ Each set of instructions is an [Agent Skill](https://agentskills.io/specificatio
     │   └── SKILL.md         # Instructions for commit messages and PR descriptions
     ├── design-doc/
     │   └── SKILL.md         # Instructions for design docs, proposals, and RFCs
+    ├── interview/
+    │   └── SKILL.md         # Instructions for interviewing the user before the work
     ├── math-paper/
     │   └── SKILL.md         # Instructions for writing mathematical papers
     └── math-talk/
@@ -43,6 +48,13 @@ The skills aim at readable articles for the stated purpose and the intended audi
 The skills are addressed to the LLM. The files in `guides/` are addressed to the person working with it.
 
 - [Running Work with Agents](guides/running-agents.md): a goal, two principles, and their methods for directing agents and writing a brief.
+- [When an Agent Should Ask You Questions](guides/asking-questions.md): when to have an agent interview you before it works, and what your part of the interview is. The `interview` skill holds the agent's side.
+
+## Research behind the instructions
+
+The files in `research/` record the sources and evidence that a guide or skill rests on, so that the reasons for its rules can be checked and revised.
+
+- [Survey: When Agents Should Ask People Questions](research/asking-questions.md): practitioner reports and studies behind the `interview` skill and the guide on asking questions.
 
 ## Install on claude.ai
 
