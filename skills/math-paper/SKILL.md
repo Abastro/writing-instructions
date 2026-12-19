@@ -7,7 +7,7 @@ description: Use when drafting or revising a mathematical paper, proof, or secti
 
 ## Parameters
 
-Before drafting, determine these parameters. Take them from the request or from the project's instructions. If either is missing, ask before you start.
+Before drafting, determine these parameters. Take them from the request or from the project's instructions. If either is missing, ask before you start. When the request is brief and the paper must fit the author's preferences, use the `interview` skill to ask.
 
 - **Intended reader**: Mathematical background, writing expectations.
 - **Writing task**: What to prepare or revise, the format, and a length budget. For a revision, the default budget is the original’s length.

@@ -7,7 +7,7 @@ description: Use when preparing or revising a mathematical talk, slides, or lect
 
 ## Parameters
 
-Before preparing the talk, determine these parameters. Take them from the request or from the project's instructions. If either is missing, ask before you start.
+Before preparing the talk, determine these parameters. Take them from the request or from the project's instructions. If either is missing, ask before you start. When the request is brief and the talk must fit the speaker's preferences, use the `interview` skill to ask.
 
 - **Intended audience**: What do they already know? What would they want to learn about the work, and in what terms would they recognize an advance?
 - **Presentation task**: What to prepare or revise, the format, and the time available.

@@ -66,6 +66,8 @@ When you give the same answer in two interviews, write it into the project's ins
 
 ### Instructions to paste
 
+With the `interview` skill installed, "interview me before you start" is enough. Without it, paste one of these.
+
 For a quick job:
 
 ```text

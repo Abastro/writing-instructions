@@ -9,7 +9,7 @@ A design document argues for a decision before the code exists. Once the decisio
 
 ## Parameters
 
-Before drafting, determine these parameters. Take them from the request or from the project's instructions. If any is missing, ask before you start.
+Before drafting, determine these parameters. Take them from the request or from the project's instructions. If any is missing, ask before you start. When the request is brief and the document must fit the author's preferences, use the `interview` skill to ask.
 
 - **Intended reader**: Who will decide or review, what they know about the system and the problem, and what they would need to see to agree or to object.
 - **Decision**: What is to be decided, by when, and how costly it is to reverse. Spend the reader's attention in proportion to that cost.
