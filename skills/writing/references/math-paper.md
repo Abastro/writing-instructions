@@ -6,7 +6,7 @@
 
 ## Instructions
 
-- Take as the main idea the mathematical goal and the simplest account of the strategy.
+- State the mathematical goal and give the simplest account of the strategy that the intended reader can follow.
 - Connect sentences through their subjects.
     Begin with an object already in the reader’s attention when that helps them follow the new claim.
 - Put a signpost inside the sentence that does the work instead of adding one before it.

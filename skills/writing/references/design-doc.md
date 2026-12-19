@@ -10,8 +10,7 @@ A design document argues for a decision before the code exists.
 
 ## Instructions
 
-- Take as the main idea the problem, the recommendation, and what it costs.
-    A reader who stops after the opening should know what is being asked of them.
+- Open with the problem, the recommendation, and what it costs, so that a reader who stops there knows what is being asked of them.
 - State the problem before any solution.
     Say what is wrong or missing today, who is affected, and what the evidence is. State the goals as conditions a design can be checked against.
     Name what is out of scope, so the reader does not judge the design against goals it does not have.

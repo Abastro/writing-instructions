@@ -9,8 +9,8 @@ The reader of a talk is its audience. They hear it once, at the speaker’s pace
 
 ## Instructions
 
-- Take as the main idea the mathematical goal and the simplest account of the strategy.
-    Put both in terms the audience can follow on first hearing, so they can see where the talk is going.
+- State the mathematical goal in terms the audience can follow on first hearing.
+    Give the simplest account of the strategy they can use to see where the talk is going.
 - Where a natural approach fails, give the audience time to see it.
     A small example can make the difficulty visible and later show how the new idea resolves it.
 - Choose the mathematical details by asking what the audience should be able to explain afterward.

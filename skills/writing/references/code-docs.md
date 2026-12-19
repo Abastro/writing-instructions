@@ -9,7 +9,7 @@ Documentation describes software as it is.
 
 ## Instructions
 
-- Take as the main idea what the software does and for whom.
+- Say first what the software does and for whom, in terms the reader can follow before knowing its vocabulary.
     Then give the shortest path to a working result, and leave options and internals for later.
 - Order the document by what its reader asks.
     A newcomer asks what it is, whether it fits their problem, how to install it, and how to run it. Answer in that order.
