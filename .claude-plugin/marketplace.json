@@ -14,7 +14,13 @@
         "repo": "Abastro/writing-instructions",
         "ref": "stable"
       },
-      "homepage": "https://github.com/Abastro/writing-instructions"
+      "homepage": "https://github.com/Abastro/writing-instructions",
+      "displayName": "Writing Instructions",
+      "author": {
+        "name": "Abastro",
+        "url": "https://github.com/Abastro"
+      },
+      "repository": "https://github.com/Abastro/writing-instructions"
     }
   ]
 }
