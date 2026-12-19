@@ -9,7 +9,7 @@ The instructions on this page hold in every format. Each format has a file that 
 
 ## Format
 
-Before you start, read the file for the format you are writing, and follow it together with this page. Where the two differ, follow the format’s file.
+Before you start, read the file for the format you are writing, and follow it together with this page. The format’s file says what the instructions below mean in that format, such as what its main idea is, and adds the instructions only that format needs. Where the two differ, follow the format’s file.
 
 | You are writing | Read |
 | :- | :- |

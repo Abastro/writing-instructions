@@ -16,7 +16,7 @@ Take these from the request, the diff, or the repository’s history. Ask only w
     Why was the change needed? Why this approach over the obvious one? What behavior differs afterward?
     If a simpler approach fails, say where; it saves the next person from trying it.
 - Describe the finished change, and write what the diff cannot show.
-    The reader has the diff beside the message, and needs the result and its reason more than the path you took to it. Call things by the names the code and the project use.
+    The reader has the diff beside the message, and needs the result and its reason more than the path you took to it.
 - Give each commit one purpose.
     If the subject line needs “and”, consider splitting the commit. Put reformatting and renaming in their own commits, so a change in behavior stands out in its diff.
 - Say what you tested and how. Say what you did not test.

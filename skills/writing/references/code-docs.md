@@ -9,7 +9,7 @@ Documentation describes software as it is.
 
 ## Instructions
 
-- Say first what the software does and for whom, in terms the reader can follow before knowing its vocabulary.
+- Take as the main idea what the software does and for whom.
     Then give the shortest path to a working result, and leave options and internals for later.
 - Order the document by what its reader asks.
     A newcomer asks what it is, whether it fits their problem, how to install it, and how to run it. Answer in that order.
@@ -24,7 +24,6 @@ Documentation describes software as it is.
     For a function or type, state what the caller must supply, what they receive, what can fail, and any effect beyond the return value.
     Give units, ranges, defaults, and who owns a resource. Leave out what the names and types already say.
 - Take each term from the code or the interface, so the reader can search for it.
-    Where the code has none, use the term the field uses.
 - Address the reader directly and give instructions in the imperative.
 - Take behavior from the code or from running it.
     Put history in a changelog and plans in a roadmap, apart from the description of current behavior. When the code changes, update the documentation in the same change.
