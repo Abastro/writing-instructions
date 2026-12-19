@@ -4,7 +4,7 @@ This guide is for the person who gives work to an AI agent. It tells you when to
 
 Have the agent ask before the work starts, only about what you alone know, and only when a wrong guess is costly to find. Otherwise have it decide and list its assumptions.
 
-The evidence behind each rule is in the [survey](asking-questions-survey.md).
+The evidence behind each rule is in the [survey](../research/asking-questions.md).
 
 ## Pick a mode
 

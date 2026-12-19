@@ -1,6 +1,6 @@
 # Survey: When Agents Should Ask People Questions
 
-This survey is the evidence behind [When an Agent Should Ask You Questions](asking-questions.md). It records what practitioners report and what research shows, as read on 19 December 2026.
+This survey is the evidence behind the guide [When an Agent Should Ask You Questions](../guides/asking-questions.md). It records what practitioners report and what research shows, as read on 19 December 2026.
 
 ## Summary
 

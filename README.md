@@ -16,8 +16,9 @@ Each set of instructions is an [Agent Skill](https://agentskills.io/specificatio
 ├── Makefile                 # `make` zips each skill into dist/ for upload
 ├── guides/
 │   ├── running-agents.md    # Guide for people who direct agents on a project
-│   ├── asking-questions.md  # Guide on when to have an agent interview you
-│   └── asking-questions-survey.md  # Sources and evidence behind that guide
+│   └── asking-questions.md  # Guide on when to have an agent interview you
+├── research/
+│   └── asking-questions.md  # Survey of sources behind that guide
 └── skills/
     ├── agent-instructions/
     │   └── SKILL.md         # Instructions for writing CLAUDE.md and AGENTS.md files
@@ -45,7 +46,13 @@ The skills aim at readable articles for the stated purpose and the intended audi
 The skills are addressed to the LLM. The files in `guides/` are addressed to the person working with it.
 
 - [Running Work with Agents](guides/running-agents.md): a goal, two principles, and their methods for directing agents and writing a brief.
-- [When an Agent Should Ask You Questions](guides/asking-questions.md): when to have an agent interview you before it works, with instructions to paste. The [survey](guides/asking-questions-survey.md) records the practitioner reports and research behind it.
+- [When an Agent Should Ask You Questions](guides/asking-questions.md): when to have an agent interview you before it works, with instructions to paste.
+
+## Research behind the instructions
+
+The files in `research/` record the sources and evidence that a guide or skill rests on, so that the reasons for its rules can be checked and revised.
+
+- [Survey: When Agents Should Ask People Questions](research/asking-questions.md): practitioner reports and studies behind the guide on asking questions.
 
 ## Install on claude.ai
 
