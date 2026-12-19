@@ -24,24 +24,25 @@ Each set of instructions is an [Agent Skill](https://agentskills.io/specificatio
     │   └── SKILL.md         # Instructions for writing CLAUDE.md and AGENTS.md files
     ├── code/
     │   └── SKILL.md         # Instructions for writing source code
-    ├── code-docs/
-    │   └── SKILL.md         # Instructions for READMEs, API docs, and guides
-    ├── commit-message/
-    │   └── SKILL.md         # Instructions for commit messages and PR descriptions
-    ├── design-doc/
-    │   └── SKILL.md         # Instructions for design docs, proposals, and RFCs
     ├── interview/
     │   └── SKILL.md         # Instructions for interviewing the user before the work
-    ├── math-paper/
-    │   └── SKILL.md         # Instructions for writing mathematical papers
-    └── math-talk/
-        └── SKILL.md         # Instructions for preparing mathematical talks
+    └── writing/
+        ├── SKILL.md         # Instructions that hold for every prose format
+        └── references/      # One file per format, read along with SKILL.md
+            ├── code-docs.md       # READMEs, API docs, and guides
+            ├── commit-message.md  # Commit messages and PR descriptions
+            ├── design-doc.md      # Design docs, proposals, and RFCs
+            ├── math-paper.md      # Mathematical papers
+            └── math-talk.md       # Mathematical talks
 ```
 
 ## Goal
 
 The skills aim at readable articles for the stated purpose and the intended audience.
 [PRINCIPLES.md](PRINCIPLES.md) states this goal and the principles the skills share. Read it before you add or change a skill.
+
+The `writing` skill states once the instructions that every prose format shares, and each file in its `references/` folder holds only what its format adds or changes.
+To cover a new format, add a file there and a row to the table in `skills/writing/SKILL.md`.
 
 ## Guides for people
 
@@ -102,4 +103,4 @@ To publish a release of the latest `main`, either:
   git push origin v1.2.0
   ```
 
-The skill bodies are plain Markdown, so you can also paste them into other LLMs.
+The skill bodies are plain Markdown, so you can also paste them into other LLMs. For a prose format, paste `skills/writing/SKILL.md` together with the format's file.
