@@ -64,29 +64,12 @@ A question is worth your attention when it passes these tests. Tell the agent wh
 
 When you give the same answer in two interviews, write it into the project's instructions. The agents guide says to replace a correction you have given twice with a mechanism, and a repeated answer is the same case.
 
-### Instructions to paste
+### Say which you want
 
-With the `interview` skill installed, "interview me before you start" is enough. Without it, paste one of these.
+Tell the agent how much to ask in one sentence.
 
-For a quick job:
-
-```text
-Decide anything unclear yourself, and end with a short list of the assumptions you made.
-```
-
-For work that must fit you:
-
-```text
-Before you start, interview me.
-
-1. Read the material I gave you first, and ask only what you cannot find there.
-2. Ask 2 to 4 open questions per round about the goal, the reader, the main claims, the constraints, and how I will check the result. Give your recommended answer with each question.
-3. Ask only what would change the structure or the claims. Decide the rest yourself.
-4. Build each round on my answers. Continue until further questions would not change the work, or until I answer mostly "you decide".
-5. Then list the assumptions you will make for everything you did not ask, and wait for my corrections.
-6. Then write the outcome, the constraints, and the check as a short outline, and wait for my approval.
-7. While working, proceed on a stated assumption unless an input is missing. List every new assumption with the result.
-```
+- For a quick job: "Decide anything unclear yourself, and list your assumptions with the result."
+- For work that must fit you: "Interview me before you start." The `interview` skill holds the steps above for the agent.
 
 ## Evidence for the methods
 

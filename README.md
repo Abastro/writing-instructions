@@ -48,7 +48,7 @@ The skills aim at readable articles for the stated purpose and the intended audi
 The skills are addressed to the LLM. The files in `guides/` are addressed to the person working with it.
 
 - [Running Work with Agents](guides/running-agents.md): a goal, two principles, and their methods for directing agents and writing a brief.
-- [When an Agent Should Ask You Questions](guides/asking-questions.md): when to have an agent interview you before it works, with instructions to paste. The `interview` skill holds the agent's side.
+- [When an Agent Should Ask You Questions](guides/asking-questions.md): when to have an agent interview you before it works, and what your part of the interview is. The `interview` skill holds the agent's side.
 
 ## Research behind the instructions
 
