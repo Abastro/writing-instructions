@@ -16,8 +16,7 @@ Before writing, determine these parameters. Take them from the request, the proj
 - **Intended reader**: Who will read the page before working on the project, whether people or agents, and what they already know about it.
 - **Goal**: What the project is for, and whether it is a condition to meet or a direction to keep moving in.
 - **What must be kept**: What no gain toward the goal may cost.
-- **Kind of page**: A principles page for a project, or a guide that carries its own goal and principles.
-- **Writing task**: What to write or revise. For a revision, the default is to keep each principle's name, because other text cites it.
+- **Writing task**: What to write or revise, and the kind of page: a principles page for a project, or a guide that carries its own goal and principles. For a revision, the default is to keep each principle's name, because other text cites it.
 
 ## Instructions
 
