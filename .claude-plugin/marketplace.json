@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "writing-instructions",
-      "description": "Skills for drafting and revising technical prose and code: source code, commit messages, docs, design docs, agent instructions, and mathematical papers and talks, and for interviewing the user before the work.",
+      "description": "Skills for drafting and revising technical prose and code: source code, commit messages, docs, design docs, goals and principles, agent instructions, and mathematical papers and talks, and for interviewing the user before the work.",
       "source": {
         "source": "github",
         "repo": "Abastro/writing-instructions",

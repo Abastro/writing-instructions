@@ -34,8 +34,10 @@ Each set of instructions is an [Agent Skill](https://agentskills.io/specificatio
     │   └── SKILL.md         # Instructions for interviewing the user before the work
     ├── math-paper/
     │   └── SKILL.md         # Instructions for writing mathematical papers
-    └── math-talk/
-        └── SKILL.md         # Instructions for preparing mathematical talks
+    ├── math-talk/
+    │   └── SKILL.md         # Instructions for preparing mathematical talks
+    └── principles/
+        └── SKILL.md         # Instructions for stating a project's goal and principles
 ```
 
 ## Goal

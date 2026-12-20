@@ -35,6 +35,8 @@ Before drafting, determine these parameters. Take them from the request or from 
 - State each claim at the strength the evidence supports.
     Distinguish what was measured, what was prototyped, and what is expected. Give the numbers behind a claim about performance or cost.
     List the risks and open questions, and say what would settle each. Cite only sources and prior decisions the author has provided; where one is needed and you don’t have it, leave a marked placeholder.
+- Name each goal, requirement, or assumption that the document refers to again, and cite it by that name.
+    A name can be read where it is cited, and it stays correct when items are added or removed. Number a list only when its order matters.
 - Make every sentence advance the decision.
     Cut background the reader already has, sections kept only because a template lists them, and sentences that announce or restate.
     Use one term for each concept and keep it throughout. Take the term from the codebase or the field, in its usual sense, and coin one only for a concept that has no name.

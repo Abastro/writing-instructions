@@ -1,6 +1,6 @@
 # When an Agent Should Ask You Questions
 
-This guide is for the person who gives work to an AI agent. It extends Principle 1 of [Running Work with Agents](running-agents.md), in the same layers of goal, principle, and methods. The `interview` skill gives the agent its side, and the [survey](../research/asking-questions.md) gives the evidence.
+This guide is for the person who gives work to an AI agent. It extends the principle "Pin down success before you add speed" of [Running Work with Agents](running-agents.md), in the same layers of goal, principle, and methods. The `interview` skill gives the agent its side, and the [survey](../research/asking-questions.md) gives the evidence.
 
 ## Goal
 

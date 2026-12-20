@@ -33,6 +33,8 @@ Before writing, determine these parameters. Take them from the request, the proj
     Give units, ranges, defaults, and who owns a resource. Leave out what the names and types already say.
 - Use one term for each concept and keep it throughout.
     Take the term from the code or the interface, so the reader can search for it. Where the code has none, use the term the field uses, in its usual sense, instead of an everyday substitute or a coinage. Define a term at its first use when the reader may not know it.
+- Name each rule, assumption, or requirement that other text refers to, and cite it by that name.
+    A name can be read where it is cited, and it stays correct when items are added or removed. Number a list only when its order matters.
 - Make every sentence serve the reader’s task.
     Cut announcements and restatements. State each claim at the strength the code supports.
     Address the reader directly and give instructions in the imperative.
