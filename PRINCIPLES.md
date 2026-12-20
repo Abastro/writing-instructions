@@ -6,7 +6,7 @@ Read this before you add a skill or change one. The instructions inside each ski
 
 Each skill makes articles more readable for their stated purpose and intended reader.
 
-An article is **readable** when its intended reader can do what they came to do with it, at the least cost in attention. This is a direction: of two drafts, the one that costs that reader less attention for the same purpose goes further.
+An article is **readable** when its intended reader can do what they came to do with it, at the least cost in attention.
 
 The article still says what it has to say.
 
