@@ -14,7 +14,7 @@ Get the results you want at the speed agents make possible.
 
 An agent has no purpose of its own. It works toward whatever it was told counts as done, which can differ from what you want. Close that gap first, and add speed second. If you automate before closing it, you get wrong results faster and in larger numbers.
 
-## Principle 1: Pin down success before you add speed
+## Principle: Pin down success before you add speed
 
 Success means what you want together with how it is verified. The check stands in for the goal, and an agent will pass whatever check you give it, so the check has to be one you trust.
 
@@ -27,7 +27,7 @@ Methods:
 - **Keep looking at the real result yourself.** If agents report passed checks for days and the number you care about has not moved, the check has drifted from the goal. Step back and find where the time or cost actually goes.
 - **Run agents in parallel only once you trust the check.** Until then you have to read every result yourself, and you are the bottleneck.
 
-## Principle 2: Then let the agents run wide, with few instructions
+## Principle: Then let the agents run wide, with few instructions
 
 Agents are strongest at breadth, and every instruction applies to every task. So give them wide work, and add an instruction only when it prevents a real failure.
 
