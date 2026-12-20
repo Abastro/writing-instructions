@@ -15,7 +15,7 @@ Before writing, determine these parameters. Take them from the request, the proj
 
 - **Intended reader**: Who will read the page before working on the project, whether people or agents, and what they already know about it.
 - **Goal**: What the project is for, and whether it is a condition to meet or a direction to keep moving in.
-- **What must be kept**: What no gain toward the goal may cost.
+- **What must be kept**: What no gain toward the goal may cost, when the goal alone would allow a bad trade.
 - **Writing task**: What to write or revise, and the kind of page: a principles page for a project, or a guide that carries its own goal and principles. For a revision, the default is to keep each principle's name, because other text cites it.
 
 ## Instructions
@@ -24,9 +24,9 @@ Before writing, determine these parameters. Take them from the request, the proj
     A goal is a condition to meet or a direction to move in. A direction suits a project that is finished and maintained to get better.
     For a condition, the reader can tell of a given result whether it meets the goal. For a direction, the reader can tell which of two results goes further. The judgment may be a person's and need not be a machine check.
     Define each term of the goal directly under it. Say what the goal does not promise where the reader would otherwise assume it.
-- Say what must be kept.
-    Beside the goal, name what no gain toward it may cost, such as correctness under a goal of speed, or security in a cryptographic library.
-    A direction needs this most, because "as much as possible" alone justifies any trade.
+- Say what must be kept when the goal alone would allow a bad trade.
+    Beside the goal, name in a sentence what no gain toward it may cost, such as correctness under a goal of speed, or security in a cryptographic library.
+    A direction needs this most, because "as much as possible" alone justifies any trade. Leave it out when the goal's own terms already rule the trade out.
 - Derive each principle from the goal.
     After each principle, give one sentence that says how it contributes to the goal or protects what must be kept.
     Ask which part of the goal would fail if the principle were dropped, and remove a principle for which there is none. Put a longer argument on a separate rationale page and link it.
@@ -43,6 +43,6 @@ Before writing, determine these parameters. Take them from the request, the proj
 - Fit the goal and the principles in one pass.
     Aim for about one screen. When the page grows past that, look for principles that overlap, methods among the principles, and reasons that run beyond a sentence.
 - Check the page from the reader's position.
-    After one reading, can they state the goal and recall each principle by its name? Given a result, can they decide whether it serves the goal, and whether it kept what must be kept?
+    After one reading, can they state the goal and recall each principle by its name? Given a result, can they decide whether it serves the goal, and whether it kept what the page says must be kept?
     Given a choice the page does not mention, do the principles settle it?
     Then reread for what to cut: would the reader miss this sentence?

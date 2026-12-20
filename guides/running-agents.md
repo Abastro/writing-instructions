@@ -12,7 +12,9 @@ It is organized in three layers, from the most lasting to the most replaceable:
 
 Get the results you want at the speed agents make possible.
 
-An agent has no purpose of its own. It works toward whatever it was told counts as done, which can differ from what you want. Close that gap first, and add speed second. If you automate before closing it, you get wrong results faster and in larger numbers.
+An agent has no purpose of its own. It works toward whatever it was told counts as done, which can differ from what you want. Close that gap first, and add speed second. If you automate before closing it, you get wrong results faster and in larger numbers. So no gain in speed may cost the results you want.
+
+Two principles serve the goal.
 
 ## Principle: Pin down success before you add speed
 

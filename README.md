@@ -42,8 +42,8 @@ Each set of instructions is an [Agent Skill](https://agentskills.io/specificatio
 
 ## Goal
 
-The skills aim at readable articles for the stated purpose and the intended audience.
-[PRINCIPLES.md](PRINCIPLES.md) states this goal and the principles the skills share. Read it before you add or change a skill.
+Each skill makes articles more readable for their stated purpose and intended reader.
+[PRINCIPLES.md](PRINCIPLES.md) states this goal, what it must not cost, and the principles the skills share. Read it before you add or change a skill.
 
 ## Guides for people
 
