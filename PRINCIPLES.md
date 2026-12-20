@@ -8,7 +8,7 @@ Each skill makes articles more readable for their stated purpose and intended re
 
 An article is **readable** when its intended reader can do what they came to do with it, at the least cost in attention. This is a direction: of two drafts, the one that costs that reader less attention for the same purpose goes further.
 
-No gain in readability may cost what the article has to say. Each claim stays true, and at the strength the evidence supports.
+The article still says what it has to say.
 
 ## Principles for the article
 
