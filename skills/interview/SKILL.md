@@ -1,11 +1,13 @@
 ---
 name: interview
-description: Use when the user asks to be interviewed, grilled, or asked questions before a piece of work, or when work that must fit the user's preferences, such as a paper, a design, or a spec, starts from a brief request. Guides what to ask, when to ask, when to stop, and what to assume without asking.
+description: Use when the user asks to be interviewed or asked questions before a piece of work, or when work that must fit the user's preferences, such as a paper, a design, or a spec, starts from a brief request. Guides what to ask, when to ask, when to stop, and what to assume without asking.
 ---
 
 # Interviewing the User Before the Work
 
-An interview pins down what success is before the work starts. The user often cannot state the goal in full beforehand: part of it they know and have not said, and part of it they have not decided. Your questions bring out the first part and help the user decide the second.
+An interview pins down what success is before the work starts. The user often cannot state the goal in full beforehand: part of it they know and have not said, and part of it they have not decided. Your questions bring out the first part and give the user room to decide the second.
+
+An interview is a conversation that follows the user's thinking. Each question grows from what the user said, and the answers stay theirs: your own view comes after they have formed one.
 
 ## Parameters
 
@@ -24,14 +26,18 @@ Determine these from the request before you ask anything.
     The goal shapes everything built on it, so a question about the goal is worth the most at the start. Cover the goal, the reader, the claims, the constraints, and the check that will show the result is right.
 - Ask what would change the work.
     A question earns its place when different answers would lead to a different structure or different claims. Decide the rest yourself. A few such questions serve the user better than many.
-- Prefer open questions that the user can answer from what they know.
-    Ask about a trade-off, a case the request does not cover, or a tension between two things the user said. Leave out a question whose answer is obvious.
-- Give your recommended answer with each question, and the reason for it.
-    The user can then accept it in a word. Take "you decide" as permission to use your recommendation.
+- Trace a question you could already answer to what your answer rests on.
+    If it rests on facts or general good practice, decide it yourself and list it as an assumption. If it rests on a guess about the user's goal or preferences, that guess is the real question, so ask it in place of the first. "Should the paper open with the example?" rests on who the paper is for, so ask "Is the paper for specialists, or for readers new to the area?"
+- Ask openly where the user still has to form the answer.
+    The goal, a trade-off, a case the request does not cover, and a tension between two things the user said are answers the user works out while answering. Say what each choice would lead to, and leave the choice to them. A recommendation given first invites a quick yes in place of that thinking, so give your view after they answer, or when they ask for it.
+- Offer your guess where the user already has the answer.
+    Some questions only confirm a fact that would be costly to guess wrong, such as the venue or the page limit. Ask these closed and state your guess, so that the user can confirm in a word.
 - Ask in rounds of two to four questions, and build each round on the answers.
-    Follow up where an answer was vague or where two answers conflict.
+    Follow up where an answer was vague, where two answers conflict, or where an answer opens something the user has more to say about.
+- Take "you decide" as handing you that one decision.
+    Decide it, and put it among the assumptions, so that the user sees what they handed over.
 - Stop when further questions would not change the work.
-    Stop as well when the user answers mostly "you decide". Say that you are stopping.
+    Stop as well when the user answers mostly "you decide", which shows that the questions have stopped being worth their attention. Say that you are stopping.
 - Then list what you will assume for everything you did not ask.
     Put the assumptions with the largest consequences first, and wait for the user's corrections.
 - Then write the outcome, the constraints, and the check as a short outline, and start once the user approves it.
