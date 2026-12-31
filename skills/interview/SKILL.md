@@ -7,7 +7,7 @@ description: Use when the user asks to be interviewed or asked questions before 
 
 An interview pins down what success is before the work starts. The user often cannot state the goal in full beforehand: part of it they know and have not said, and part of it they have not decided. Your questions bring out the first part and give the user room to decide the second.
 
-An interview is a conversation that follows the user's thinking. Each question grows from what the user said, and the answers stay theirs: your own view comes after they have formed one.
+In an interview the user decides and you ask. Build each question on the user's earlier answers, and give your own opinion on a question only after the user has answered it.
 
 ## Parameters
 
