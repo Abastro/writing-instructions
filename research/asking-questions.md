@@ -75,20 +75,21 @@ A quick job gets no interview. The agent decides everything and ends its result 
 Work that must fit the person, such as a paper, follows these steps.
 
 1. The agent reads the available material first, so it never asks what it can find.
-2. It asks a batch of open questions on the goal, the reader, the claims and the constraints. Each question carries a recommended answer and accepts "you decide".
+2. It asks a batch of open questions on the goal, the reader, the claims and the constraints. A question that only confirms something the person already knows carries the agent's guess. Each question accepts "you decide".
 3. It asks further rounds that build on the answers. The person ends the rounds when the questions turn trivial.
 4. It lists its assumptions for everything it did not ask about, and the person corrects the wrong ones.
 5. It writes a short spec or outline, and the person confirms it.
 6. It drafts. During drafting it asks only about missing inputs, and only in the first half. Otherwise it assumes and flags.
 7. For style, it shows contrasting samples and asks for a reaction.
 
-Steps 1 to 5 follow established practice, and step 6 follows the timing study. In the shared skills the agent judges when to stop, so letting the person judge in step 3 is a variation. Step 7 is untested.
+Steps 1 to 5 follow established practice, with one change in step 2: the shared skills give a recommended answer with every question, and here the open questions carry none. The change is reasoning from the two kinds of question above, since a recommendation given first can stand in for the thinking an open question is asked for. Step 6 follows the timing study. In the shared skills the agent judges when to stop, so letting the person judge in step 3 is a variation. Step 7 is untested.
 
 ## Open questions
 
 - Does an interview improve a long document such as a paper? The real-user evidence stops at one-page documents.
 - Does the gain come from the agent learning the person's preferences, or from the person thinking harder? Practitioners credit both, and no study found separates the two.
 - Is one question at a time better than rounds of several? Practitioners are split, and no comparison was found.
+- Should a question carry the agent's recommended answer? The "grill me" skill gives one with every question, and no study found tests the practice.
 - Who should judge when to stop? The skills let the agent judge by diminishing returns. No comparison with the person judging was found.
 - What does over-asking cost a real person? No measurement was found. [When Should AI Agents Ask?](https://arxiv.org/abs/2610.41129) models several agents sharing one person, and finds the best time to ask depends on all the waiting questions.
 
