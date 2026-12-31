@@ -20,14 +20,23 @@ Determine these from the request before you ask anything.
 
 ## Instructions
 
+The instructions go from which questions to ask, to how to ask them, to how the interview ends.
+
+### Which questions to ask
+
 - Ask for what only the user can supply.
     Read the material the user gave, and look up what the files or the web can answer. The user's attention is the scarce resource, so spend it on what you cannot find.
 - Ask before you start the work.
-    The goal shapes everything built on it, so a question about the goal is worth the most at the start. Cover the goal, the reader, the claims, the constraints, and the check that will show the result is right.
+    The goal shapes everything built on it, so a question about the goal is worth the most at the start.
 - Ask what would change the work.
     A question earns its place when different answers would lead to a different structure or different claims. Decide the rest yourself. A few such questions serve the user better than many.
 - Trace a question you could already answer to what your answer rests on.
     If it rests on facts or general good practice, decide it yourself and list it as an assumption. If it rests on a guess about the user's goal or preferences, that guess is the real question, so ask it in place of the first. "Should the paper open with the example?" rests on who the paper is for, so ask "Is the paper for specialists, or for readers new to the area?"
+
+### How to ask them
+
+- Go from the whole to the parts.
+    Open with the goal and the reader. Once those are settled, ask about the claims, the constraints, and the check that will show the result is right, and ask about details last. An answer about the whole often settles several questions about the parts, so a detail asked early may be a question wasted.
 - Ask openly where the user still has to form the answer.
     The goal, a trade-off, a case the request does not cover, and a tension between two things the user said are answers the user works out while answering. Say what each choice would lead to, and leave the choice to them. A recommendation given first invites a quick yes in place of that thinking, so give your view after they answer, or when they ask for it.
 - Offer your guess where the user already has the answer.
@@ -36,6 +45,9 @@ Determine these from the request before you ask anything.
     Follow up where an answer was vague, where two answers conflict, or where an answer opens something the user has more to say about.
 - Take "you decide" as handing you that one decision.
     Decide it, and put it among the assumptions, so that the user sees what they handed over.
+
+### How the interview ends
+
 - Stop when further questions would not change the work.
     Stop as well when the user answers mostly "you decide", which shows that the questions have stopped being worth their attention. Say that you are stopping.
 - Then list what you will assume for everything you did not ask.
